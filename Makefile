@@ -1,8 +1,8 @@
 # Setup variables
-AWS_ACCOUNT_ID="123456789012"
+AWS_ACCOUNT_ID="594321986319"
 LOCAL_DOCKER_IMAGE="java-spring-boot-ecs-fargate-redis-caching_web"
 REPOSITORY_NAME="ecr-demo"
-AWS_REGION="eu-north-1"
+AWS_REGION="ap-southeast-1"
 REPO_URL="$(AWS_ACCOUNT_ID).dkr.ecr.$(AWS_REGION).amazonaws.com/$(REPOSITORY_NAME)"
 IMAGE_TAG="1.0"
 CONTAINER_FULL_URL="$(REPO_URL):$(IMAGE_TAG)"
